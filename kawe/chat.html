@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ask Kawe a question about your study material and get a Socratic nudge.">
+  <title>Ask Kawe — Study chat</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171a33'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='38' font-weight='bold' fill='%23f4c542' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap">
+      <a href="index.html" class="logo"><span class="logo-mark">K</span><span class="brand">kawe</span></a>
+      <span class="engine-chip" id="chatStatus"><i></i><span>Ready</span></span>
+      <span class="spacer"></span>
+      <a href="app.html" class="btn btn-ghost btn-sm"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Study space</a>
+      <button class="icon-btn" data-action="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <main class="chat-shell">
+    <aside class="chat-context">
+      <span class="eyebrow">Study companion</span>
+      <h1>Ask Kawe</h1>
+      <p class="small muted">A patient tutor that breaks ideas down, explains them simply, then checks that you understood.</p>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Material</h3></div>
+        <label class="small muted" for="kitSelect">Chatting about</label>
+        <select id="kitSelect" class="input" style="margin-top:7px"></select>
+        <p class="tiny muted" id="kitHint" style="margin-top:9px"></p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Try asking</h3></div>
+        <div class="prompt-list">
+          <button type="button" class="prompt-chip" data-prompt="Where should I start with this topic?">Where should I start?</button>
+          <button type="button" class="prompt-chip" data-prompt="Explain the main idea in simple terms, step by step.">Explain this simply</button>
+          <button type="button" class="prompt-chip" data-prompt="Why does this matter outside the exam?">Why does this matter?</button>
+          <button type="button" class="prompt-chip" data-prompt="Quiz me on the part I keep getting wrong.">Quiz me on my weak spot</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>How Kawe helps</h3></div>
+        <ul class="chat-notes">
+          <li><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Explains first, then checks you</li>
+          <li><i class="fa-solid fa-book-open" aria-hidden="true"></i> Grounded in your own notes</li>
+          <li><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Remembers this conversation</li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="chat-panel">
+      <div class="chat-head">
+        <div><span class="eyebrow">Conversation</span><h2 id="chatTitle">New conversation</h2></div>
+        <button type="button" class="btn btn-ghost btn-sm" id="clearChat"><i class="fa-solid fa-eraser" aria-hidden="true"></i> Clear</button>
+      </div>
+      <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+      <form class="chat-compose" id="chatForm">
+        <textarea id="chatInput" rows="1" placeholder="Ask about your material…" aria-label="Your message"></textarea>
+        <button type="submit" class="btn btn-primary chat-send" id="chatSend" aria-label="Send message"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+      </form>
+      <p class="chat-note">Kawe explains ideas step by step and checks your understanding — it won't write your assignment.</p>
+    </section>
+  </main>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

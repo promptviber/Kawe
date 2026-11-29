@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kawe turns your lecture notes into active study sessions — smart questions, flashcards, guides and tests — built for medical and health-science students.">
+  <meta name="theme-color" content="#5655d8">
+  <title>Kawe — Active recall for medical and health-science students</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%235655d8'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='38' font-weight='bold' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/marketing.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="index.html" class="logo" aria-label="Kawe home"><span class="logo-mark">K</span><span class="brand">kawe</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#product">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#tools">Study tools</a>
+        <a href="#why">Why Kawe</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" data-action="theme" aria-label="Toggle dark mode" title="Toggle theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+        <a href="login.html" class="btn btn-ghost btn-sm">Log in</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Sign up <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <button class="icon-btn menu-btn" data-action="menu" aria-label="Open menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero wrap" id="product">
+      <div class="hero-copy">
+        <span class="hero-pill"><i class="pulse-dot"></i> Built for medical and health-science students · Free to start</span>
+        <h1><span class="line">Stop rereading.</span><span class="line highlight-line">Start remembering.</span></h1>
+        <p class="hero-sub">Kawe turns your anatomy, physiology and pharmacology notes, slides and PDFs into an active study session — questions, flashcards, guides and tests built around what <em>you</em> actually know.</p>
+        <div class="hero-actions">
+          <a href="app.html#create" class="btn btn-primary btn-lg">Study free now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a href="#how" class="btn btn-ghost btn-lg"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> See how it works</a>
+        </div>
+        <p class="hero-note">Your notes stay on your device until you generate a kit. No signup needed.</p>
+      </div>
+
+      <div class="hero-stage">
+        <div class="recall-card" id="recallCard">
+          <span class="recall-tab">Question 07 · Mitochondria</span>
+          <div class="recall-inner">
+            <div class="recall-face recall-front">
+              <span class="recall-label">Cell Biology Fundamentals</span>
+              <div class="q-prompt mock-q" id="typedQuestion">Which statement best explains why mitochondria are called the powerhouse of the cell?</div>
+              <div class="mock-options">
+                <div class="mock-opt"><span class="key">A</span> They store genetic information for the cell.</div>
+                <div class="mock-opt"><span class="key">B</span> They produce most of the cell's ATP through respiration.</div>
+                <div class="mock-opt"><span class="key">C</span> They control which substances enter the cell.</div>
+                <div class="mock-opt"><span class="key">D</span> They assemble proteins from amino acids.</div>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm recall-flip" id="recallFlip"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Reveal answer</button>
+            </div>
+            <div class="recall-face recall-back" inert aria-hidden="true">
+              <span class="recall-label">Answer revealed</span>
+              <div class="back-title">They produce most of the cell's ATP through respiration.</div>
+              <p class="back-body">Mitochondria use their folded inner membrane to run oxidative phosphorylation. That is why they are called the powerhouse of the cell. Try explaining it back to yourself before moving on.</p>
+              <button type="button" class="btn btn-ghost btn-sm recall-flip" id="recallBack"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Back to question</button>
+            </div>
+          </div>
+        </div>
+        <span class="hero-margin-note">Active recall, one card at a time</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee-band" aria-label="Why learners choose Kawe">
+      <div class="marquee-label">Built around how your brain actually learns</div>
+      <div class="marquee" id="marqueeA">
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span> From notes to first question in seconds</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-brain" aria-hidden="true"></i></span> Active recall, not passive rereading</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span> Questions target your weak spots</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i></span> Spaced repetition that sticks</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> Study in any language</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-lock" aria-hidden="true"></i></span> Private by default, local-first</div>
+      </div>
+      <div class="marquee reverse" id="marqueeB" aria-hidden="true">
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span> From notes to first question in seconds</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-brain" aria-hidden="true"></i></span> Active recall, not passive rereading</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span> Questions target your weak spots</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i></span> Spaced repetition that sticks</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> Study in any language</div>
+        <div class="marquee-item"><span class="em"><i class="fa-solid fa-lock" aria-hidden="true"></i></span> Private by default, local-first</div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section wrap" id="how">
+      <div class="section-head center reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>From messy notes to real mastery in four steps.</h2>
+        <p>No setup, no formatting, no decision fatigue. Kawe takes you straight into studying.</p>
+      </div>
+      <div class="steps reveal" id="steps">
+        <button class="step-tab on" data-step="0"><span class="step-num">1</span><span><b>Drop your material</b><small>PDF, notes, slides, text</small></span></button>
+        <button class="step-tab" data-step="1"><span class="step-num">2</span><span><b>Get your kit</b><small>Built in seconds</small></span></button>
+        <button class="step-tab" data-step="2"><span class="step-num">3</span><span><b>Study actively</b><small>Questions, not answers</small></span></button>
+        <button class="step-tab" data-step="3"><span class="step-num">4</span><span><b>See your mastery</b><small>Know before exam day</small></span></button>
+      </div>
+      <div class="step-stage reveal">
+        <div class="step-visual" id="stepVisual">
+          <div class="vis-upload"><span class="up-icon"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i></span><b>Drop anything</b><small>Txt · MD · PDF · DOCX · paste · describe</small></div>
+        </div>
+        <div class="step-copy" id="stepCopy">
+          <span class="eyebrow">Step 01</span>
+          <h3>Upload or describe anything.</h3>
+          <p>Drag in lecture notes, a PDF, or just paste a topic. Kawe reads it in your browser and keeps the source on your device.</p>
+          <ul><li>No account or credit card</li><li>Images too — Kawe can read them</li><li>Study in your native language</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="section-tight wrap" id="tools">
+      <div class="section-head reveal">
+        <span class="eyebrow">One kit, every tool</span>
+        <h2>Everything you need to actually learn.</h2>
+        <p>Every tool is generated from your own material, so it matches your course — not a generic question bank.</p>
+      </div>
+      <div class="reel reveal" id="reel">
+        <div class="tool-list" id="toolList">
+          <button class="tool-btn on" data-tool="smart"><span class="tool-ico"><i class="fa-solid fa-brain" aria-hidden="true"></i></span><span><b>Smart Study</b><small>Adaptive Socratic questions</small></span></button>
+          <button class="tool-btn" data-tool="guide"><span class="tool-ico"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span><span><b>Study Guide</b><small>Editable, structured notes</small></span></button>
+          <button class="tool-btn" data-tool="cards"><span class="tool-ico"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span><span><b>Flashcards</b><small>Spaced repetition built in</small></span></button>
+          <button class="tool-btn" data-tool="summary"><span class="tool-ico"><i class="fa-solid fa-scissors" aria-hidden="true"></i></span><span><b>Summaries</b><small>The signal, none of the noise</small></span></button>
+          <button class="tool-btn" data-tool="test"><span class="tool-ico"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i></span><span><b>Practice Tests</b><small>Timed exam simulation</small></span></button>
+          <button class="tool-btn" data-tool="games"><span class="tool-ico"><i class="fa-solid fa-dice" aria-hidden="true"></i></span><span><b>Games</b><small>Match and guess-the-term</small></span></button>
+          <button class="tool-btn" data-tool="audio"><span class="tool-ico"><i class="fa-solid fa-headphones" aria-hidden="true"></i></span><span><b>Audio session</b><small>Listen and recall anywhere</small></span></button>
+          <button class="tool-btn" data-tool="progress"><span class="tool-ico"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span><span><b>Progress</b><small>Mastery you can see</small></span></button>
+        </div>
+        <div class="tool-stage" id="toolStage">
+          <span class="stage-ico"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+          <h3>Smart Study</h3>
+          <p>Kawe asks questions about your material instead of handing you answers. Get a hint, think it through, then see the reasoning.</p>
+          <div class="tool-demo"><div class="demo-card">“Which statement best explains the main idea?” <br><br><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Hint: look at the sentence where the key term is defined.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section wrap" id="why">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why Kawe works</span>
+        <h2>Designed to make you think harder, not scroll longer.</h2>
+      </div>
+      <div class="why-grid reveal">
+        <div class="why-card"><div class="why-ico"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div><h3>Active recall</h3><p>Retrieving an answer from memory strengthens it far more than rereading. Kawe makes retrieval the default.</p></div>
+        <div class="why-card"><div class="why-ico"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i></div><h3>Spaced repetition</h3><p>Cards you find hard come back sooner. Cards you know well come back later. No manual scheduling.</p></div>
+        <div class="why-card"><div class="why-ico"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div><h3>Adaptive focus</h3><p>Your weak topics rise to the top. Mastered material steps aside. Every minute goes where it counts.</p></div>
+        <div class="why-card"><div class="why-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></div><h3>Socratic by design</h3><p>Hints guide your thinking instead of giving away the answer. Understanding beats memorising.</p></div>
+      </div>
+      <div class="anti-cheat reveal"><span class="em"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span><div><b>Made to learn, not to cheat.</b><p>Kawe will not write your essay or finish your assignment. It helps you understand the material so you can do it yourself.</p></div></div>
+    </section>
+
+    <!-- STATS -->
+    <section class="section-tight wrap">
+      <div class="stat-band reveal">
+        <div class="stat"><b>Free</b><span>to start studying</span></div>
+        <div class="stat"><b>8</b><span>tools in every kit</span></div>
+        <div class="stat"><b>Any</b><span>language, powered by AI</span></div>
+        <div class="stat"><b>Sync</b><span>optional, when you sign in</span></div>
+      </div>
+    </section>
+
+    <!-- SAMPLE KITS -->
+    <section class="section wrap" id="kits">
+      <div class="section-head reveal"><span class="eyebrow">Try a kit</span><h2>Jump straight in with a free study kit.</h2><p>No upload needed. Pick a subject and start answering questions right now.</p></div>
+      <div class="kit-grid reveal">
+        <a class="kit-card" href="app.html?kit=anatomy"><span class="kit-emoji"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></span><span class="subject">Anatomy</span><h3>Human Anatomy Essentials</h3><p>Bone, muscle contraction, the heart and the nervous system.</p><span class="go">Start studying <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+        <a class="kit-card" href="app.html?kit=bio"><span class="kit-emoji"><i class="fa-solid fa-dna" aria-hidden="true"></i></span><span class="subject">Biology</span><h3>Cell Biology Fundamentals</h3><p>Mitochondria, DNA replication, membranes and cell division.</p><span class="go">Start studying <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+        <a class="kit-card" href="app.html?kit=algebra"><span class="kit-emoji"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i></span><span class="subject">Mathematics</span><h3>Algebra Foundations</h3><p>Equations, functions, inequalities and problem solving.</p><span class="go">Start studying <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+        <a class="kit-card" href="app.html?kit=wwii"><span class="kit-emoji"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span><span class="subject">History</span><h3>World War II: Turning Points</h3><p>Key events, causes and consequences, made memorable.</p><span class="go">Start studying <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+      </div>
+    </section>
+
+    <!-- PROGRESS -->
+    <section class="section-tight wrap">
+      <div class="progress-preview reveal">
+        <div class="panel"><div class="panel-head"><h3>Know exactly what you know</h3></div><div class="donut" style="--pct:68%"><div><b>68%</b><small>mastered</small></div></div><p class="small muted center" style="margin-top:16px">Mastery updates after every answer — per topic, not just overall.</p></div>
+        <div class="panel"><div class="panel-head"><h3>Your last 28 days</h3><span class="chip mint"><i class="fa-solid fa-fire" aria-hidden="true"></i> 7-day streak</span></div><p class="small muted">Consistency beats cramming. Kawe keeps the streak visible so small sessions add up.</p><div class="heat" id="heatPreview"></div><div class="topic-row" style="margin-top:20px"><b>Mitochondria</b><div class="bar"><i style="width:82%"></i></div><span>82%</span></div><div class="topic-row"><b>DNA replication</b><div class="bar"><i style="width:61%"></i></div><span>61%</span></div><div class="topic-row"><b>Cell division</b><div class="bar"><i style="width:44%"></i></div><span>44%</span></div></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section wrap" id="faq">
+      <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Good questions, honest answers.</h2></div>
+      <div class="faq reveal">
+        <details open><summary>Is Kawe really free?</summary><p>Yes, to start. The core study tools — kits, Smart Study, flashcards, guides, tests, games and progress — are free, with no account and no credit card. Free accounts get a daily number of AI-generated kits. The optional Plus plan (from ₦2,500/month) adds much higher AI limits.</p></details>
+        <details><summary>Do I need to set anything up?</summary><p>No. Kawe works right away with its built-in generator, which builds real questions and flashcards from your text. When online AI generation is available, your kits are even richer and understand context better.</p></details>
+        <details><summary>What can I upload?</summary><p>Text, Markdown, CSV, JSON, PDF and DOCX files are parsed in your browser. You can paste text directly or just describe a topic. Images can be transcribed too.</p></details>
+        <details><summary>Where does my data go?</summary><p>As a guest, your kits and progress are stored in your browser. If you create an account, they sync to the cloud so you can study on any device and keep them if you clear your browser. Your material is only sent for AI processing when you generate a kit.</p></details>
+        <details><summary>Can Kawe write my essay for me?</summary><p>No — by design. Kawe is built for active recall and understanding. It gives hints and asks questions instead of completing assessments for you.</p></details>
+        <details><summary>Does it work on my phone?</summary><p>Yes. The interface is responsive, with a bottom navigation bar on small screens. Just open Kawe in your phone's browser.</p></details>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section-tight wrap" id="pricing">
+      <div class="reveal" style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <div class="price-card">
+          <h3>Free</h3>
+          <div class="big">₦0<em>/forever</em></div>
+          <p>All eight study tools, the offline generator and progress tracking, plus a daily number of AI kits. No credit card.</p>
+          <a href="app.html#create" class="btn btn-lg">Create your first kit <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="price-card">
+          <h3>Plus</h3>
+          <div class="big">₦2,500<em>/month</em></div>
+          <p>Much higher daily AI limits for exam season. Or ₦6,000 for 3 months. Pay securely with Paystack.</p>
+          <a href="upgrade.html" class="btn btn-primary btn-lg">Get Plus <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap final-cta">
+      <h2>Your notes already have the answers.<br>Kawe helps you find them.</h2>
+      <p>Start with one upload. See your first question in seconds.</p>
+      <a href="app.html#create" class="btn btn-primary btn-lg">Start studying free <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a href="index.html" class="logo"><span class="logo-mark">K</span><span class="brand">kawe</span></a><p class="small muted" style="margin-top:12px;max-width:280px">An open, local-first study companion built on active recall and curiosity.</p></div>
+        <div><h4>Product</h4><a href="#product">Overview</a><a href="#how">How it works</a><a href="#tools">Study tools</a><a href="#kits">Sample kits</a></div>
+        <div><h4>Learn</h4><a href="#why">Why Kawe</a><a href="#faq">FAQ</a><a href="chat.html">Ask Kawe</a><a href="app.html#dashboard">Dashboard</a></div>
+        <div><h4>Get started</h4><a href="signup.html">Create account</a><a href="login.html">Log in</a><a href="app.html#create">Create a kit</a><a href="app.html#progress">Your progress</a><a href="#pricing">Pricing</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Kawe. Built for learners.</span><span>Built by a student, for students.</span></div>
+    </div>
+  </footer>
+
+  <div class="drawer-scrim" data-action="close-menu"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <div class="row" style="justify-content:space-between;margin-bottom:14px"><span class="logo"><span class="logo-mark">K</span>kawe</span><button class="icon-btn" data-action="close-menu" aria-label="Close menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+    <a href="#product">Product</a><a href="#how">How it works</a><a href="#tools">Study tools</a><a href="#why">Why Kawe</a><a href="#faq">FAQ</a>
+    <a href="login.html" style="margin-top:16px">Log in <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    <a href="signup.html">Create account <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    <a href="app.html#dashboard">Open app <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+  </aside>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="js/shared.js"></script>
+  <script src="js/marketing.js"></script>
+</body>
+</html>

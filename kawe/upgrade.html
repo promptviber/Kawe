@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Upgrade to Kawe Plus for higher daily AI limits.">
+  <title>Upgrade to Plus — Kawe</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171a33'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='38' font-weight='bold' fill='%23f4c542' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="index.html" class="logo"><span class="logo-mark">K</span><span class="brand">kawe</span></a>
+      <nav class="main-nav"><a href="index.html#how">How it works</a><a href="index.html#tools">Study tools</a><a href="index.html#faq">FAQ</a></nav>
+      <div class="header-actions"><button class="icon-btn" data-action="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button><a href="app.html" class="btn btn-primary btn-sm">Open study space</a></div>
+    </div>
+  </header>
+
+  <main class="wrap" style="max-width:760px;padding:48px 20px 80px">
+    <a href="app.html" class="auth-home"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to study space</a>
+    <h1 style="margin:14px 0 6px">Kawe Plus</h1>
+    <p class="muted" style="margin-bottom:22px">Much higher daily AI limits for exam season. The core study tools stay free.</p>
+
+    <div id="planStatus" class="auth-message show ok" style="display:none;margin-bottom:18px" role="status"></div>
+    <div id="msg" class="auth-message" role="alert" style="margin-bottom:18px"></div>
+
+    <div id="signedOut" style="display:none">
+      <p style="margin-bottom:14px">Create a free account (or sign in) first so we can attach Plus to it.</p>
+      <div class="row gap-8" style="flex-wrap:wrap">
+        <a class="btn btn-primary" href="signup.html?next=upgrade.html">Create account</a>
+        <a class="btn btn-ghost" href="login.html?next=upgrade.html">Sign in</a>
+      </div>
+    </div>
+
+    <div id="plans" style="display:none;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+      <div class="price-card">
+        <h3>1 month</h3>
+        <div class="big"><span id="priceMonth">₦2,500</span><em>/month</em></div>
+        <p>Up to 200 AI kits per day. Pay again whenever you like.</p>
+        <button class="btn btn-lg" data-plan="plus_month" type="button">Pay with Paystack</button>
+      </div>
+      <div class="price-card">
+        <h3>3 months · exam pass</h3>
+        <div class="big"><span id="priceExam">₦6,000</span><em>/3 months</em></div>
+        <p>Best value for a full exam block. Same limits, paid once.</p>
+        <button class="btn btn-primary btn-lg" data-plan="plus_exam" type="button">Pay with Paystack</button>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:18px">Payments are handled securely by Paystack (cards, bank transfer, USSD). Kawe never sees your card details. Questions? Reply to the email you sign up with.</p>
+  </main>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/upgrade.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Kawe study app — turn your material into smart questions, flashcards, guides, tests and games.">
+  <meta name="theme-color" content="#5655d8">
+  <title>Kawe — Your study space</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%235655d8'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='38' font-weight='bold' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="wrap">
+        <a href="index.html" class="logo"><span class="logo-mark">K</span><span class="brand">kawe</span></a>
+        <span class="engine-chip demo" id="engineChip" title="AI status"><i></i><span>Checking…</span></span>
+        <span class="spacer"></span>
+        <a href="chat.html" class="icon-btn" title="Ask Kawe" aria-label="Ask Kawe"><i class="fa-solid fa-comments" aria-hidden="true"></i></a>
+        <span class="streak-chip" id="streakChip" title="Study streak"><i class="fa-solid fa-fire" aria-hidden="true"></i> 0</span>
+        <button class="icon-btn" data-action="theme" aria-label="Toggle dark mode" title="Toggle theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+        <button class="icon-btn" data-action="open-settings" aria-label="Settings" title="Settings"><i class="fa-solid fa-gear" aria-hidden="true"></i></button>
+        <button class="icon-btn" data-action="go-home" aria-label="Back to home" title="Home"><i class="fa-solid fa-house" aria-hidden="true"></i></button>
+        <a href="login.html" class="avatar" id="avatar" title="Account" style="width:34px;height:34px;border-radius:8px;background:var(--gradient);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800">K</a>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="app-side" aria-label="Study tools">
+        <div class="side-label">Workspace</div>
+        <button class="side-link on" data-view="dashboard"><span class="em"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></span> Dashboard</button>
+        <button class="side-link" data-view="create"><span class="em"><i class="fa-solid fa-plus" aria-hidden="true"></i></span> New study kit</button>
+        <button class="side-link" data-view="library"><span class="em"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></span> My kits</button>
+
+        <div class="side-label">Study tools</div>
+        <button class="side-link" data-view="study"><span class="em"><i class="fa-solid fa-brain" aria-hidden="true"></i></span> Smart Study</button>
+        <button class="side-link" data-view="flashcards"><span class="em"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span> Flashcards <span class="badge" id="dueBadge">0</span></button>
+        <button class="side-link" data-view="guide"><span class="em"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span> Study guide</button>
+        <button class="side-link" data-view="summary"><span class="em"><i class="fa-solid fa-scissors" aria-hidden="true"></i></span> Summaries</button>
+        <button class="side-link" data-view="test"><span class="em"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i></span> Practice test</button>
+        <button class="side-link" data-view="games"><span class="em"><i class="fa-solid fa-dice" aria-hidden="true"></i></span> Games</button>
+        <a href="chat.html" class="side-link"><span class="em"><i class="fa-solid fa-comments" aria-hidden="true"></i></span> Ask Kawe</a>
+
+        <div class="side-label">Insights</div>
+        <button class="side-link" data-view="history"><span class="em"><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i></span> Question history</button>
+        <button class="side-link" data-view="progress"><span class="em"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span> Progress</button>
+        <div class="side-foot"><a class="side-link" href="upgrade.html"><span class="em"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span> Upgrade to Plus</a><button class="side-link" data-view="settings"><span class="em"><i class="fa-solid fa-gear" aria-hidden="true"></i></span> Settings</button></div>
+      </aside>
+
+      <main class="app-main" id="view" aria-live="polite">
+        <div class="empty"><div class="spinner" style="margin:0 auto 14px"></div>Loading your study space…</div>
+      </main>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#dashboard" data-view="dashboard"><span class="em"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></span>Home</a>
+    <a href="#create" data-view="create"><span class="em"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>Create</a>
+    <a href="#study" data-view="study"><span class="em"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>Study</a>
+    <a href="#flashcards" data-view="flashcards"><span class="em"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>Cards</a>
+    <a href="#progress" data-view="progress"><span class="em"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>Progress</a>
+  </nav>
+  <a href="chat.html" class="chat-fab" aria-label="Ask Kawe"><i class="fa-solid fa-comments" aria-hidden="true"></i></a>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
